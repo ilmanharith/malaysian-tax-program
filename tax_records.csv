@@ -1,0 +1,9 @@
+User ID,Test Case ID,Year of Assessment,Annual Income,Total Tax Relief,Chargeable Income,Tax Before Rebate,Tax Rebate,Final Tax Payable
+ahmad_ilman,N/A,2026,100000.0,2000.0,98000.0,9020.0,0.0,9020.0
+ahmad_ilman,N/A,2026,100000.0,2000.0,98000.0,9020.0,0.0,9020.0
+ahmad_ilman,T01,2026,9000,9000,0,0.0,400.0,0.0
+ahmad_ilman,T02,2026,40000,9000,31000,480.0,400.0,80.0
+ahmad_ilman,T03,2026,65000,14000,51000,1610.0,0.0,1610.0
+ahmad_ilman,T04,2026,120000,18000,102000,9900.0,0.0,9900.0
+ahmad_ilman,T05,2026,83000,12000,71000,3890.0,0.0,3890.0
+ahmad_harith,N/A,2026,100000.0,2000.0,98000.0,9020.0,0.0,9020.0
